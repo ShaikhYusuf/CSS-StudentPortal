@@ -1,0 +1,50 @@
+[
+    {
+        "studentId": 1,
+        "month": "October",
+        "totalDays": 22,
+        "presentDays": 20,
+        "percentage": 90.9
+    },
+    {
+        "studentId": 3,
+        "month": "October",
+        "totalDays": 22,
+        "presentDays": 18,
+        "percentage": 81.8
+    },
+    {
+        "studentId": 4,
+        "month": "October",
+        "totalDays": 22,
+        "presentDays": 22,
+        "percentage": 100.0
+    },
+    {
+        "studentId": 5,
+        "month": "October",
+        "totalDays": 22,
+        "presentDays": 15,
+        "percentage": 68.2
+    },
+    {
+        "studentId": 6,
+        "month": "October",
+        "totalDays": 22,
+        "presentDays": 21,
+        "percentage": 95.5
+    },
+    {
+        "studentId": 7,
+        "month": "October",
+        "totalDays": 22,
+        "presentDays": 19,
+        "percentage": 86.4
+    },
+    {
+        "studentId": 1,
+        "date": "2023-10-01",
+        "status": "Present",
+        "remarks": "On time"
+    }
+]

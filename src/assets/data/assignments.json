@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "courseCode": "CSS-AS-404",
+        "title": "Responsive Layout Design",
+        "dueDate": "2026-02-20",
+        "status": "Pending",
+        "maxMarks": 20
+    },
+    {
+        "id": 2,
+        "courseCode": "MAD-TM-404",
+        "title": "Android Login Activity",
+        "dueDate": "2026-02-22",
+        "status": "Pending",
+        "maxMarks": 15
+    },
+    {
+        "id": 3,
+        "courseCode": "NIS-FS-404",
+        "title": "Case Study on Firewalls",
+        "dueDate": "2026-02-18",
+        "status": "Submitted",
+        "maxMarks": 10
+    },
+    {
+        "id": 4,
+        "courseCode": "SFT-UA-404",
+        "title": "Write Test Cases for ATM",
+        "dueDate": "2026-02-15",
+        "status": "Late",
+        "maxMarks": 10
+    },
+    {
+        "id": 5,
+        "courseCode": "ETI-HA-404",
+        "title": "Report on 5G Technology",
+        "dueDate": "2026-02-25",
+        "status": "Pending",
+        "maxMarks": 20
+    }
+]

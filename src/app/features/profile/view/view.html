@@ -1,0 +1,51 @@
+<div class="container">
+    <h2>My Profile</h2>
+
+    <div class="card" *ngIf="student">
+        <div class="card-body">
+            <div style="display:flex; gap:2rem; align-items:center; flex-wrap:wrap;">
+
+                <div style="flex:0 0 150px; text-align:center;">
+                    <div
+                        style="width:120px; height:120px; background:var(--border-color); border-radius:50%; margin:0 auto; display:flex; align-items:center; justify-content:center; font-size:3rem; color:var(--secondary-color);">
+                        {{ student.name.charAt(0) }}
+                    </div>
+                </div>
+
+                <div style="flex:1;">
+                    <h3 style="margin-top:0; color:var(--primary-color);">{{ student.name }}</h3>
+                    <p class="text-muted" style="font-size:1.1rem;">{{ student.rollNo }}</p>
+
+                    <div
+                        style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-top:1.5rem;">
+                        <div>
+                            <strong style="display:block; color:var(--secondary-color);">Department</strong>
+                            <span>{{ student.department }}</span>
+                        </div>
+                        <div>
+                            <strong style="display:block; color:var(--secondary-color);">Course</strong>
+                            <span>{{ student.course }}</span>
+                        </div>
+                        <div>
+                            <strong style="display:block; color:var(--secondary-color);">Semester</strong>
+                            <span>{{ student.semester }}</span>
+                        </div>
+                        <div>
+                            <strong style="display:block; color:var(--secondary-color);">Email</strong>
+                            <span>{{ student.email }}</span>
+                        </div>
+                        <div>
+                            <strong style="display:block; color:var(--secondary-color);">Phone</strong>
+                            <span>{{ student.phone }}</span>
+                        </div>
+                        <div>
+                            <strong style="display:block; color:var(--secondary-color);">Address</strong>
+                            <span>{{ student.address }}</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

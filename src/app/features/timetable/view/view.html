@@ -1,0 +1,55 @@
+<div class="timetable-wrapper">
+    <div class="header-info">
+        <h3>My Schedule</h3>
+        <p class="subtitle">Semester VI • Room 404</p>
+    </div>
+
+    <mat-tab-group [selectedIndex]="currentDayIndex" animationDuration="300ms" mat-stretch-tabs="false"
+        mat-align-tabs="center">
+        <mat-tab *ngFor="let day of timetable" [label]="day.day">
+            <div class="day-schedule-container">
+                <div class="timeline-feed">
+                    <div *ngFor="let slot of day.slots" class="timeline-item"
+                        [class.break-item]="slot.type === 'BREAK'">
+
+                        <!-- Time Column -->
+                        <div class="time-col">
+                            <span class="start-time">{{ slot.time.split('-')[0] }}</span>
+                            <span class="end-time">{{ slot.time.split('-')[1] }}</span>
+                        </div>
+
+                        <!-- Connector -->
+                        <div class="connector">
+                            <div class="dot" [class.active-dot]="slot.type !== 'BREAK'"></div>
+                            <div class="line"></div>
+                        </div>
+
+                        <!-- Card Column -->
+                        <div class="content-col">
+                            <mat-card class="slot-card" [class.lab-card]="slot.type === 'LAB'"
+                                [class.free-card]="slot.type === 'FREE'">
+                                <mat-card-content>
+                                    <div class="card-header-row">
+                                        <span class="slot-type">{{ slot.type }}</span>
+                                        <ng-container *ngIf="slot.type === 'LAB'">
+                                            <mat-icon class="card-icon">science</mat-icon>
+                                        </ng-container>
+                                        <ng-container *ngIf="slot.type === 'LECTURE'">
+                                            <mat-icon class="card-icon">class</mat-icon>
+                                        </ng-container>
+                                    </div>
+
+                                    <h4 class="subject-title">
+                                        <ng-container *ngFor="let line of getLines(slot.subject); let last = last">
+                                            {{ line }}<br *ngIf="!last">
+                                        </ng-container>
+                                    </h4>
+                                </mat-card-content>
+                            </mat-card>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </mat-tab>
+    </mat-tab-group>
+</div>

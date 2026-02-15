@@ -1,0 +1,302 @@
+[
+    {
+        "day": "Monday",
+        "slots": [
+            {
+                "time": "9.15-10.15",
+                "subject": "CSS-AS-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "10.15-11.15",
+                "subject": "CSS-AS-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "11.15-12.15",
+                "subject": "CPE-FS/HA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "12.15-1.15",
+                "subject": "CPE-FS/HA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "1.15-2.00",
+                "subject": "LUNCH BREAK",
+                "type": "BREAK"
+            },
+            {
+                "time": "2.00-3.00",
+                "subject": "MAN-TM-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "3.00-4.00",
+                "subject": "MAN-TM-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "4.00-5.00",
+                "subject": "CO1-MAD-TM-NL3\nCO2-FREE\nCO3-FREE",
+                "type": "LAB"
+            },
+            {
+                "time": "5.00-6.00",
+                "subject": "CO1-MAD-TM-NL3\nCO2-FREE\nCO3-FREE",
+                "type": "LAB"
+            }
+        ]
+    },
+    {
+        "day": "Tuesday",
+        "slots": [
+            {
+                "time": "9.15-10.15",
+                "subject": "SFT-UA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "10.15-11.15",
+                "subject": "SFT-UA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "11.15-12.15",
+                "subject": "CO1-SFT-UA-NL\nCO2-NIS-FS-NL2\nCO3-CSS-AS-NL3",
+                "type": "LAB"
+            },
+            {
+                "time": "12.15-1.15",
+                "subject": "CO1-SFT-UA-NL\nCO2-NIS-FS-NL2\nCO3-CSS-AS-NL3",
+                "type": "LAB"
+            },
+            {
+                "time": "1.15-2.00",
+                "subject": "LUNCH BREAK",
+                "type": "BREAK"
+            },
+            {
+                "time": "2.00-3.00",
+                "subject": "MAD-TM-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "3.00-4.00",
+                "subject": "MAN-TM-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "4.00-5.00",
+                "subject": "CO1-MAD-TM-NL3\nCO2-FREE\nCO3-FREE",
+                "type": "LAB"
+            },
+            {
+                "time": "5.00-6.00",
+                "subject": "CO1-MAD-TM-NL3\nCO2-FREE\nCO3-FREE",
+                "type": "LAB"
+            }
+        ]
+    },
+    {
+        "day": "Wednesday",
+        "slots": [
+            {
+                "time": "9.15-10.15",
+                "subject": "SFT-UA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "10.15-11.15",
+                "subject": "NIS-FS-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "11.15-12.15",
+                "subject": "ETI-HA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "12.15-1.15",
+                "subject": "ETI-HA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "1.15-2.00",
+                "subject": "LUNCH BREAK",
+                "type": "BREAK"
+            },
+            {
+                "time": "2.00-3.00",
+                "subject": "CO1-FREE\nCO2-MAD-TM-NL3\nCO3-SFT-UA-NL",
+                "type": "LAB"
+            },
+            {
+                "time": "3.00-4.00",
+                "subject": "CO1-FREE\nCO2-MAD-TM-NL3\nCO3-SFT-UA-NL",
+                "type": "LAB"
+            },
+            {
+                "time": "4.00-5.00",
+                "subject": "CO1-FREE\nCO2-MAD-TM-NL3\nCO3-FREE",
+                "type": "LAB"
+            },
+            {
+                "time": "5.00-6.00",
+                "subject": "CO1-FREE\nCO2-MAD-TM-NL3\nCO3-FREE",
+                "type": "LAB"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "slots": [
+            {
+                "time": "9.15-10.15",
+                "subject": "CO1-CSS-AS-NL3\nCO2-SFT-UA-NL2\nCO3-FREE",
+                "type": "LAB"
+            },
+            {
+                "time": "10.15-11.15",
+                "subject": "CO1-CSS-AS-NL3\nCO2-SFT-UA-NL2\nCO3-FREE",
+                "type": "LAB"
+            },
+            {
+                "time": "11.15-12.15",
+                "subject": "NIS-FS-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "12.15-1.15",
+                "subject": "NIS-FS-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "1.15-2.00",
+                "subject": "LUNCH BREAK",
+                "type": "BREAK"
+            },
+            {
+                "time": "2.00-3.00",
+                "subject": "CO1-SFT-UA-NL\nCO2-CSS-AS-NL2\nCO3-MAD-TM-NL3",
+                "type": "LAB"
+            },
+            {
+                "time": "3.00-4.00",
+                "subject": "CO1-SFT-UA-NL\nCO2-CSS-AS-NL2\nCO3-MAD-TM-NL3",
+                "type": "LAB"
+            },
+            {
+                "time": "4.00-5.00",
+                "subject": "CO1-FREE\nCO2-FREE\nCO3-MAD-TM-NL3",
+                "type": "LAB"
+            },
+            {
+                "time": "5.00-6.00",
+                "subject": "CO1-FREE\nCO2-FREE\nCO3-MAD-TM-NL3",
+                "type": "LAB"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "slots": [
+            {
+                "time": "9.15-10.15",
+                "subject": "CO1-CSS-AS-NL3\nCO2-SFT-UA-NL\nCO3-NIS-FS-NL2",
+                "type": "LAB"
+            },
+            {
+                "time": "10.15-11.15",
+                "subject": "CO1-CSS-AS-NL3\nCO2-SFT-UA-NL\nCO3-NIS-FS-NL2",
+                "type": "LAB"
+            },
+            {
+                "time": "11.15-12.15",
+                "subject": "CO1-NIS-FS-NL2\nCO2-CSS-AS-NL3\nCO3-SFT-UA-NL",
+                "type": "LAB"
+            },
+            {
+                "time": "12.15-1.15",
+                "subject": "CO1-NIS-FS-NL2\nCO2-CSS-AS-NL3\nCO3-SFT-UA-NL",
+                "type": "LAB"
+            },
+            {
+                "time": "1.15-2.00",
+                "subject": "LUNCH BREAK",
+                "type": "BREAK"
+            },
+            {
+                "time": "2.00-3.00",
+                "subject": "MAD-TM-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "3.00-4.00",
+                "subject": "ETI-HA-404",
+                "type": "LECTURE"
+            },
+            {
+                "time": "4.00-5.00",
+                "subject": "CO1-FREE\nCO2-FREE\nCO3-CSS-AS-NL3",
+                "type": "LAB"
+            },
+            {
+                "time": "5.00-6.00",
+                "subject": "CO1-FREE\nCO2-FREE\nCO3-CSS-AS-NL3",
+                "type": "LAB"
+            }
+        ]
+    },
+    {
+        "day": "Saturday",
+        "slots": [
+            {
+                "time": "9.15-10.15",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "10.15-11.15",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "11.15-12.15",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "12.15-1.15",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "1.15-2.00",
+                "subject": "LUNCH BREAK",
+                "type": "BREAK"
+            },
+            {
+                "time": "2.00-3.00",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "3.00-4.00",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "4.00-5.00",
+                "subject": "FREE",
+                "type": "FREE"
+            },
+            {
+                "time": "5.00-6.00",
+                "subject": "FREE",
+                "type": "FREE"
+            }
+        ]
+    }
+]

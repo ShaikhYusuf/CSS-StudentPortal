@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "rollNo": "S12345",
+        "email": "john.doe@example.com",
+        "phone": "+1 234 567 890",
+        "address": "123 Main St, Cityville",
+        "course": "Computer Science",
+        "department": "Engineering",
+        "semester": 4,
+        "photoUrl": "assets/images/student.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Ayaan Khan",
+        "rollNo": "231346",
+        "email": "ayaan231346@example.com",
+        "phone": "+91 9876543210",
+        "address": "45, Bandra West, Mumbai",
+        "course": "Computer Engineering",
+        "department": "CO",
+        "semester": 6,
+        "photoUrl": "assets/images/student.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Mohammed Arif",
+        "rollNo": "231345",
+        "email": "arif231345@example.com",
+        "phone": "+91 9876543211",
+        "address": "12, Kurla West, Mumbai",
+        "course": "Computer Engineering",
+        "department": "CO",
+        "semester": 6,
+        "photoUrl": "assets/images/student.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Zaid Ansari",
+        "rollNo": "231347",
+        "email": "zaid231347@example.com",
+        "phone": "+91 9876543212",
+        "address": "78, Andheri East, Mumbai",
+        "course": "Computer Engineering",
+        "department": "CO",
+        "semester": 6,
+        "photoUrl": "assets/images/student.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Faizan Sheikh",
+        "rollNo": "231348",
+        "email": "faizan231348@example.com",
+        "phone": "+91 9876543213",
+        "address": "34, Jogeshwari, Mumbai",
+        "course": "Computer Engineering",
+        "department": "CO",
+        "semester": 6,
+        "photoUrl": "assets/images/student.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Imran Shaikh",
+        "rollNo": "231349",
+        "email": "imran231349@example.com",
+        "phone": "+91 9876543214",
+        "address": "56, Malad West, Mumbai",
+        "course": "Computer Engineering",
+        "department": "CO",
+        "semester": 6,
+        "photoUrl": "assets/images/student.jpg"
+    }
+]

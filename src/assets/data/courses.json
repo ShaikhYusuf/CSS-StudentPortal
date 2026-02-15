@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "code": "CSS-AS-404",
+        "name": "Client Side Scripting",
+        "instructor": "Prof. Aqsa Shaikh",
+        "credits": 4,
+        "department": "Computer Science"
+    },
+    {
+        "id": 2,
+        "code": "MAN-TM-404",
+        "name": "Management",
+        "instructor": "Prof. Tehreem Mulla",
+        "credits": 3,
+        "department": "Management"
+    },
+    {
+        "id": 3,
+        "code": "SFT-UA-404",
+        "name": "Software Testing",
+        "instructor": "Prof. Uzma Alam",
+        "credits": 4,
+        "department": "Computer Science"
+    },
+    {
+        "id": 4,
+        "code": "NIS-FS-404",
+        "name": "Network & Information Security",
+        "instructor": "Prof. Farhanaaz Sayed",
+        "credits": 4,
+        "department": "Computer Science"
+    },
+    {
+        "id": 5,
+        "code": "ETI-HA-404",
+        "name": "Emerging Trends in IT",
+        "instructor": "Prof. Hafeeza Ansari",
+        "credits": 3,
+        "department": "Information Technology"
+    },
+    {
+        "id": 6,
+        "code": "MAD-TM-404",
+        "name": "Mobile Application Development",
+        "instructor": "Prof. Tehreem Mulla",
+        "credits": 5,
+        "department": "Computer Science"
+    },
+    {
+        "id": 7,
+        "code": "CPE-FS/HA-404",
+        "name": "Capstone Project",
+        "instructor": "Prof. Farhanaz / Prof. Hafeeza",
+        "credits": 3,
+        "department": "Hardware"
+    }
+]

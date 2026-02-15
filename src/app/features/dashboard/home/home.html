@@ -1,0 +1,91 @@
+<div class="dashboard-container" *ngIf="!isLoading; else loading">
+
+    <!-- Welcome Banner -->
+    <mat-card class="welcome-banner mb-4">
+        <mat-card-header>
+            <mat-card-title>{{ summary.welcomeMessage }}</mat-card-title>
+            <mat-card-subtitle>Here's what's happening today.</mat-card-subtitle>
+        </mat-card-header>
+    </mat-card>
+
+    <!-- Alerts Section -->
+    <div class="alerts-section mb-4" *ngIf="alerts.length > 0">
+        <div *ngFor="let alert of alerts" class="alert-item" [ngClass]="alert.type">
+            <mat-icon>{{ alert.icon }}</mat-icon>
+            <span>{{ alert.message }}</span>
+        </div>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid mb-4">
+        <mat-card class="stat-card attendance">
+            <mat-card-content>
+                <div class="stat-value">{{ summary.attendancePercentage }}%</div>
+                <div class="stat-label">Attendance</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card cgpa">
+            <mat-card-content>
+                <div class="stat-value">{{ summary.cgpa }}</div>
+                <div class="stat-label">CGPA</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card assignments">
+            <mat-card-content>
+                <div class="stat-value">{{ summary.pendingAssignmentsCount }}</div>
+                <div class="stat-label">Pending Assignments</div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="stat-card fees">
+            <mat-card-content>
+                <div class="stat-value">{{ summary.pendingFeesCount }}</div>
+                <div class="stat-label">Pending Fees</div>
+            </mat-card-content>
+        </mat-card>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="charts-grid mb-4">
+        <mat-card class="chart-card">
+            <mat-card-header>
+                <mat-card-title>Attendance Trends</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="chart-container" *ngIf="chartsData.attendance">
+                    <canvas baseChart [data]="chartsData.attendance" [options]="lineChartOptions" [type]="'line'">
+                    </canvas>
+                </div>
+            </mat-card-content>
+        </mat-card>
+
+        <mat-card class="chart-card">
+            <mat-card-header>
+                <mat-card-title>Academic Performance</mat-card-title>
+            </mat-card-header>
+            <mat-card-content>
+                <div class="chart-container" *ngIf="chartsData.marks">
+                    <canvas baseChart [data]="chartsData.marks" [options]="barChartOptions" [type]="'bar'">
+                    </canvas>
+                </div>
+            </mat-card-content>
+        </mat-card>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions-row">
+        <button mat-raised-button color="primary" routerLink="/assignments">View Assignments</button>
+        <button mat-raised-button color="accent" routerLink="/fees">Pay Fees</button>
+        <button mat-stroked-button routerLink="/profile">Update Profile</button>
+    </div>
+
+</div>
+
+<ng-template #loading>
+    <div class="loading-container">
+        <mat-spinner diameter="50"></mat-spinner>
+        <p>Loading Dashboard...</p>
+    </div>
+</ng-template>

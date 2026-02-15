@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "semester": 4,
+        "type": "Tuition Fee",
+        "amount": 5000,
+        "paid": 5000,
+        "pending": 0,
+        "status": "Paid",
+        "dueDate": "2023-08-15"
+    },
+    {
+        "id": 2,
+        "semester": 4,
+        "type": "Library Fee",
+        "amount": 500,
+        "paid": 0,
+        "pending": 500,
+        "status": "Pending",
+        "dueDate": "2023-09-01"
+    },
+    {
+        "id": 3,
+        "semester": 4,
+        "type": "Exam Fee",
+        "amount": 1000,
+        "paid": 1000,
+        "pending": 0,
+        "status": "Paid",
+        "dueDate": "2023-10-01"
+    }
+]

@@ -1,0 +1,33 @@
+<div class="container">
+    <h2>Academic Results</h2>
+    <div class="card">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Course Code</th>
+                    <th>Internal</th>
+                    <th>External</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                    <th>GPA</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let mark of marks">
+                    <td>{{ mark.courseCode }}</td>
+                    <td>{{ mark.internal }}</td>
+                    <td>{{ mark.external }}</td>
+                    <td><strong>{{ mark.total }}</strong></td>
+                    <td>
+                        <span [ngClass]="{
+              'text-success': mark.grade.startsWith('A'),
+              'text-warning': mark.grade.startsWith('B') || mark.grade.startsWith('C'),
+              'text-danger': mark.grade === 'F'
+            }">{{ mark.grade }}</span>
+                    </td>
+                    <td>{{ mark.gpa }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

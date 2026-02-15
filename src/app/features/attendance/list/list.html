@@ -1,0 +1,23 @@
+<div class="container">
+    <h2>Attendance</h2>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Remarks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let record of attendance">
+                <td>{{ record.date }}</td>
+                <td>
+                    <span [ngClass]="record.status === 'Present' ? 'text-success' : 'text-danger'">
+                        {{ record.status }}
+                    </span>
+                </td>
+                <td><small class="text-muted">{{ record.remarks || '-' }}</small></td>
+            </tr>
+        </tbody>
+    </table>
+</div>

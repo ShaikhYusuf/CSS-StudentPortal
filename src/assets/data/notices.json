@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Mid-Term Exam Schedule",
+        "date": "2023-10-10",
+        "category": "Academic",
+        "content": "The mid-term exams will commence from November 1st. Please check the timetable.",
+        "important": true
+    },
+    {
+        "id": 2,
+        "title": "Library Closed on Sunday",
+        "date": "2023-10-12",
+        "category": "General",
+        "content": "The library will remain closed this Sunday due to maintenance.",
+        "important": false
+    },
+    {
+        "id": 3,
+        "title": "Tech Fest Registration",
+        "date": "2023-10-15",
+        "category": "Event",
+        "content": "Register for the annual Tech Fest before October 30th.",
+        "important": false
+    }
+]

@@ -1,0 +1,83 @@
+[
+    {
+        "studentId": 1,
+        "courseCode": "CSS-AS-404",
+        "internal": 28,
+        "external": 65,
+        "total": 93,
+        "grade": "A+",
+        "gpa": 4.0
+    },
+    {
+        "studentId": 3,
+        "courseCode": "CSS-AS-404",
+        "internal": 25,
+        "external": 60,
+        "total": 85,
+        "grade": "A",
+        "gpa": 3.7
+    },
+    {
+        "studentId": 3,
+        "courseCode": "MAN-TM-404",
+        "internal": 22,
+        "external": 55,
+        "total": 77,
+        "grade": "B+",
+        "gpa": 3.2
+    },
+    {
+        "studentId": 4,
+        "courseCode": "CSS-AS-404",
+        "internal": 30,
+        "external": 70,
+        "total": 100,
+        "grade": "O",
+        "gpa": 4.0
+    },
+    {
+        "studentId": 4,
+        "courseCode": "MAN-TM-404",
+        "internal": 28,
+        "external": 68,
+        "total": 96,
+        "grade": "O",
+        "gpa": 4.0
+    },
+    {
+        "studentId": 5,
+        "courseCode": "CSS-AS-404",
+        "internal": 15,
+        "external": 40,
+        "total": 55,
+        "grade": "C",
+        "gpa": 2.0
+    },
+    {
+        "studentId": 5,
+        "courseCode": "MAN-TM-404",
+        "internal": 18,
+        "external": 45,
+        "total": 63,
+        "grade": "B",
+        "gpa": 2.5
+    },
+    {
+        "studentId": 6,
+        "courseCode": "CSS-AS-404",
+        "internal": 27,
+        "external": 63,
+        "total": 90,
+        "grade": "A+",
+        "gpa": 3.9
+    },
+    {
+        "studentId": 7,
+        "courseCode": "CSS-AS-404",
+        "internal": 20,
+        "external": 55,
+        "total": 75,
+        "grade": "B+",
+        "gpa": 3.1
+    }
+]
