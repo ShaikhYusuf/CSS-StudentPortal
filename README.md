@@ -1,59 +1,55 @@
-# StudentPortal
+# Student Portal (React + Vite)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.4.
+A modern, responsive Student Portal built with React and Vite. It features a dual-role system (Student and Admin) with a seamless, premium UI.
 
-## Development server
+## Features
 
-To start a local development server, run:
+### Student Portal
+- **Dashboard**: View key metrics and recent notices.
+- **Academics**: Access Courses, Assignments, Attendance, Marks, and Timetable.
+- **Feedback Module**: Submit categorized feedback, rate experiences (Star Rating), and track the real-time status (Pending, Reviewed, Resolved) of all submissions.
+- **Profile**: View personal student details.
 
-```bash
-ng serve
-```
+### Admin Module
+- **Admin Dashboard**: View platform-wide statistics, interactive charts (Students by Department, Fee Collection), and a recent activity feed.
+- **User Management**: A full CRUD interface for managing portal users, complete with search, role filters, and real-time updates.
+- **Feedback Reviews**: Manage and update the status of all student-submitted feedback.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Tech Stack
+- **Frontend**: React 18, React Router v6
+- **Build Tool**: Vite
+- **Styling**: Pure CSS with Earth-tone design system, CSS Variables, responsive grid/flexbox layouts.
+- **Data Persistence**: A custom Vite Dev Server plugin (`/api/save`) enables real persistence by writing directly to JSON files (`public/data/*.json`). No separate backend is required.
 
-## Code scaffolding
+## Getting Started
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+1. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
 
-```bash
-ng generate component component-name
-```
+2. **Start the Development Server:**
+   ```bash
+   npm run dev
+   ```
+   The application will run on `http://localhost:4200/`.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+3. **Build for Production:**
+   ```bash
+   npm run build
+   ```
+   The compiled output will be available in the `dist/` directory.
 
-```bash
-ng generate --help
-```
+## Default Credentials
 
-## Building
+| Role    | Username  | Password    |
+|---------|-----------|-------------|
+| Admin   | `admin`   | `password123` |
+| Student | `student` | `password123` |
 
-To build the project run:
+*(Note: Use User Management in the Admin Panel to add new credentials.)*
 
-```bash
-ng build
-```
+## Data Management
+All user data, courses, assignments, and feedback are stored as JSON files inside the `public/data/` directory.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+The custom Vite plugin dynamically intercepts POST requests to `/api/save` and writes them back to the disk, meaning actions like creating users or submitting feedback persist across browser reloads and server restarts.

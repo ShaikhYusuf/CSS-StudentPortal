@@ -25,3 +25,7 @@ Thumbs.db
 # Misc
 /coverage
 *.local
+
+# Data Persistence Files (Local Changes)
+/public/data/*.json
+!/public/data/seed/

@@ -1,0 +1,412 @@
+.user-management {
+    max-width: 1400px;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── Toolbar ────────────────────────────────── */
+.um-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.um-search-group {
+    position: relative;
+    flex: 1;
+    max-width: 420px;
+}
+
+.um-search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: #94a3b8;
+    pointer-events: none;
+}
+
+.um-search-input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 0.92rem;
+    background: #fff;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+.um-search-input:focus {
+    outline: none;
+    border-color: #f2a116;
+    box-shadow: 0 0 0 3px rgba(242, 161, 22, 0.15);
+}
+
+.um-toolbar-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.um-filter-select {
+    padding: 0.7rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    background: #fff;
+    cursor: pointer;
+    font-family: inherit;
+    color: #334155;
+    transition: border-color 0.2s;
+}
+
+.um-filter-select:focus {
+    outline: none;
+    border-color: #f2a116;
+}
+
+.um-btn-add {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.25rem;
+    background: linear-gradient(135deg, #f2a116 0%, #e8950e 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(242, 161, 22, 0.3);
+}
+
+.um-btn-add .material-icons {
+    font-size: 20px;
+}
+
+.um-btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(242, 161, 22, 0.4);
+}
+
+/* ── Table ───────────────────────────────────── */
+.um-table-wrapper {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 6px 16px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.um-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.um-table thead {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.um-table thead th {
+    padding: 1rem 1.25rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.um-table tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+    transition: background-color 0.15s;
+}
+
+.um-table tbody tr:hover {
+    background: #fefce8;
+}
+
+.um-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.um-table tbody td {
+    padding: 0.85rem 1.25rem;
+    font-size: 0.92rem;
+    color: #334155;
+}
+
+.um-user-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.um-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #f2a116 0%, #f7d794 100%);
+    color: #3b140e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.um-username {
+    background: #f1f5f9;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #475569;
+    font-family: 'Fira Code', 'Consolas', monospace;
+}
+
+.um-role-badge {
+    display: inline-block;
+    padding: 0.3rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+}
+
+.um-role-badge.admin {
+    background: rgba(139, 92, 246, 0.1);
+    color: #7c3aed;
+}
+
+.um-role-badge.student {
+    background: rgba(59, 130, 246, 0.1);
+    color: #2563eb;
+}
+
+.um-empty {
+    text-align: center;
+    padding: 3rem !important;
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* ── Actions ─────────────────────────────────── */
+.um-actions {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+}
+
+.um-btn-action {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    padding: 0;
+}
+
+.um-btn-action .material-icons {
+    font-size: 18px;
+}
+
+.um-btn-action.edit {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+.um-btn-action.edit:hover {
+    background: rgba(59, 130, 246, 0.2);
+    transform: scale(1.05);
+}
+
+.um-btn-action.delete {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+.um-btn-action.delete:hover {
+    background: rgba(239, 68, 68, 0.2);
+    transform: scale(1.05);
+}
+
+.um-delete-confirm {
+    display: flex;
+    gap: 0.3rem;
+}
+
+.um-btn-action.confirm-yes {
+    background: rgba(239, 68, 68, 0.15);
+    color: #dc2626;
+}
+.um-btn-action.confirm-yes:hover {
+    background: #dc2626;
+    color: #fff;
+}
+
+.um-btn-action.confirm-no {
+    background: rgba(100, 116, 139, 0.1);
+    color: #64748b;
+}
+.um-btn-action.confirm-no:hover {
+    background: rgba(100, 116, 139, 0.2);
+}
+
+.um-footer-info {
+    text-align: right;
+    padding: 0.75rem 0;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+/* ── Modal ───────────────────────────────────── */
+.um-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    animation: modalFadeIn 0.2s ease;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.um-modal {
+    background: #fff;
+    border-radius: 20px;
+    width: 480px;
+    max-width: 90vw;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: modalSlideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes modalSlideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.um-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 1.75rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.um-modal-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.um-modal-close {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: #f1f5f9;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.2s;
+}
+
+.um-modal-close:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.um-modal-body {
+    padding: 1.5rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.um-form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 0.4rem;
+}
+
+.um-form-group input,
+.um-form-group select {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-family: inherit;
+    transition: all 0.2s;
+    background: #fff;
+    color: #1e293b;
+}
+
+.um-form-group input:focus,
+.um-form-group select:focus {
+    outline: none;
+    border-color: #f2a116;
+    box-shadow: 0 0 0 3px rgba(242, 161, 22, 0.12);
+}
+
+.um-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding: 1.25rem 1.75rem;
+    border-top: 1px solid #f1f5f9;
+}
+
+.um-btn-cancel {
+    padding: 0.65rem 1.25rem;
+    background: #f1f5f9;
+    color: #475569;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.um-btn-cancel:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.um-btn-save {
+    padding: 0.65rem 1.5rem;
+    background: linear-gradient(135deg, #f2a116 0%, #e8950e 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(242, 161, 22, 0.3);
+}
+
+.um-btn-save:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(242, 161, 22, 0.4);
+}

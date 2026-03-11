@@ -6,6 +6,19 @@ async function fetchJson(path) {
     return res.json();
 }
 
+async function saveJson(file, data) {
+    const res = await fetch('/api/save', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ file, data }),
+    });
+    if (!res.ok) {
+        const err = await res.json();
+        throw new Error(err.error || 'Failed to save');
+    }
+    return res.json();
+}
+
 export const dataService = {
     getUsers: () => fetchJson('users.json'),
     getStudentProfile: () => fetchJson('students.json'),
@@ -16,4 +29,9 @@ export const dataService = {
     getNotices: () => fetchJson('notices.json'),
     getFees: () => fetchJson('fees.json'),
     getTimetable: () => fetchJson('timetable.json'),
+    getFeedback: () => fetchJson('feedback.json'),
+
+    saveUsers: (data) => saveJson('users.json', data),
+    saveStudents: (data) => saveJson('students.json', data),
+    saveFeedback: (data) => saveJson('feedback.json', data),
 };

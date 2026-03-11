@@ -11,11 +11,12 @@ const navItems = [
     { path: '/marks', label: 'Marks' },
     { path: '/notices', label: 'Notices' },
     { path: '/timetable', label: 'Timetable' },
+    { path: '/feedback', label: 'Feedback' },
     { path: '/profile', label: 'Profile' },
 ];
 
 export default function MainLayout() {
-    const { logout } = useAuth();
+    const { logout, isAdmin } = useAuth();
 
     return (
         <div className="layout-wrapper">
@@ -25,6 +26,12 @@ export default function MainLayout() {
                 </div>
 
                 <nav className="sidebar-nav">
+                    {isAdmin && (
+                        <NavLink to="/admin" className="admin-panel-link">
+                            <span className="material-icons" style={{ fontSize: '18px', marginRight: '0.5rem' }}>admin_panel_settings</span>
+                            Admin Panel
+                        </NavLink>
+                    )}
                     {navItems.map(item => (
                         <NavLink
                             key={item.path}
@@ -47,3 +54,4 @@ export default function MainLayout() {
         </div>
     );
 }
+

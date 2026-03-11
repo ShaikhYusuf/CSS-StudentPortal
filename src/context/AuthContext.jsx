@@ -20,7 +20,7 @@ export function AuthProvider({ children }) {
             if (found) {
                 localStorage.setItem('user', JSON.stringify(found));
                 setUser(found);
-                navigate('/dashboard');
+                navigate(found.role === 'admin' ? '/admin' : '/dashboard');
             } else {
                 alert('Invalid username or password');
             }
@@ -37,9 +37,11 @@ export function AuthProvider({ children }) {
     }, [navigate]);
 
     const isLoggedIn = !!user;
+    const role = user?.role || null;
+    const isAdmin = role === 'admin';
 
     return (
-        <AuthContext.Provider value={{ user, login, logout, isLoggedIn }}>
+        <AuthContext.Provider value={{ user, login, logout, isLoggedIn, role, isAdmin }}>
             {children}
         </AuthContext.Provider>
     );
